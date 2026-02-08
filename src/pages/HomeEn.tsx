@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import SeoHead from '../components/SeoHead';
 import Hero from '../../components/Hero';
+import Process from '../../components/Process';
 import Renovations from '../../components/Renovations';
 import Services from '../../components/Services';
 import Portfolio from '../../components/Portfolio';
@@ -29,10 +30,11 @@ const HomeEn: React.FC = () => {
             />
             <Hero
                 h1={t('hero.title')}
-                subtitle={t('hero.subtitle')}
+                subtitle={t('hero.hook')}
                 cta={t('hero.cta')}
             />
             <Renovations />
+            <Process />
             <Services />
             <Portfolio />
             <BeforeAfter />
